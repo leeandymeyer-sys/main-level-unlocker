@@ -1,0 +1,12 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "andy.level-unlocker",
+    "name": "Main Level Unlocker",
+    "version": "v1.0.0",
+    "developer": "Andy",
+    "description": "Requires 100% completion of the previous main level. Stereo Madness stays unlocked.",
+    "tags": ["gameplay", "utility", "offline"]
+}
